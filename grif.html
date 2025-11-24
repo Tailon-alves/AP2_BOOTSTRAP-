@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> GRIFINÓRIA </title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="modal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Grifinória</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Olá seha bem-vindo a casa da Grifinória </p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary">Save changes</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <header class="bg-dark text-white p-3 text-center">
+        <h1> Grifinória </h1>
+    </header>
+    <nav class="navbar navbar-expand-sm bg-dark navbar-dark">
+        <div class="container-fluid">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="grif.html" role="button"
+                            data-bs-toggle="dropdown">Casas</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="grif.html">Grifinória</a></li>
+                            <li><a class="dropdown-item" href="Son.html"> Sonserina</a></li>
+                            <li><a class="dropdown-item" href="lufa.html"> lufa-lufa</a> </li>
+                            <li><a class="dropdown-item" href="corni.html"> Corvirnal</a> </li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- Carousel -->
+    <main>
+        <div id="demo" class="carousel slide" data-bs-ride="carousel">
+
+            <!-- Indicators/dots -->
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="2"></button>
+            </div>
+
+            <!-- The slideshow/carousel -->
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="Gryf.jpg" alt="Grifinória" d-block w-100">
+                </div>
+                <div class="carousel-item">
+                    <img src="https://kanto.legiaodosherois.com.br/w750-h450-k1/wp-content/uploads/2020/12/legiao_QLfuZlObMsFN.jpg.webp"
+                        alt="Integrantes" class="d-block w-100">
+                </div>
+                <div class="carousel-item">
+                    <img src="https://tm.ibxk.com.br/2021/05/02/02162048222008.jpg?ims=fit-in/800x500/filters:quality(70)"
+                        alt="Grifinória" class="d-block w-100">
+                </div>
+            </div>
+
+            <!-- Left and right controls/icons -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </main>
+
+    <!-- conhecimento/ informação -->
+    <h2> Conhecendo Grifinória</h2>
+    <div class="d-flex">
+        <div class="p-2 bg-danger flex-fill">Grifinória é uma das quatro casas da Escola de Magia e Bruxaria de
+            Hogwarts, fundada por Godric Gryffindor. Seus alunos são conhecidos pela coragem, ousadia, bravura e
+            cavalheirismo. As cores da casa são o escarlate
+            e o dourado, e seu animal simbólico é o leão. O fantasma patrono é Nick Quase Sem Cabeça. </div>
+        <div class="p-2 bg-warning flex-fill"> A Sala Comunal localiza-se em uma das torres mais altas do castelo,
+            guardada pela Mulher Gorda. É um lugar aconchegante, decorado com as cores da casa e um grande retrato de
+            diretores da casa.</div>
+        <div class="p-2 bg-danger flex-fill"> Os membros da Grifinória incluem Harry Potter, Rony Weasley, Hermione
+            Granger, o "trio de ouro". Outros membros notáveis são os Marotos (Tiago Potter, Sirius Black, Remo Lupin e
+            Pedro Pettigrew), a família Weasley (todos os seus sete filhos), e o diretor Alvo Dumbledore</div>
+    </div>
+    <!-- rodape embaixo-->
+    <footer class="footer text-center py-3">
+        <div class="container"></div>
+        <p>&copy; 2024 Tailon de Barros Alves</p>
+        <div class="social-icons">
+            <a target="_blank" text-dark href="https://github.com/Tailon-alves">
+                <i class="fab fa-github"></i> 
+                Github</a>
+            <a target="_blank" href="https://www.linkedin.com/in/tailon-barros-alves-46a250375/">
+                <i class="fab fa-linkedin"></i>
+                Linkedin</a>
+            <a target="_blank" href="https://www.youtube.com/">
+                <i class="fab fa-youtube"></i>
+                Youtube</a>
+            <a target="_blank" href="https://www.instagram.com/">
+                <i class="fab fa-instagram"></i>
+                Instagram </a>
+        </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
